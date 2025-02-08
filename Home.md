@@ -4,6 +4,6 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](/Proyecto)
+[Explicación del proyecto](./Proyecto)
 
-[Funcionamiento de Módulos](/Funcionamiento)
+[Funcionamiento de Módulos](./Funcionamiento)
