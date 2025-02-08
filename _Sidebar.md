@@ -1,4 +1,4 @@
-#Explorador de secciones
+# Explorador de secciones
 
 Aquí tienes acceso a todas las secciones principales.
 
